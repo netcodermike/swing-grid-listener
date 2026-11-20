@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="See and hear how swing shifts offbeat eighth notes within an otherwise steady grid.">
+  <title>Swing Grid Listener</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.mjs"></script>
+</head>
+<body>
+<main>
+  <div class="heading">
+    <div><h1>Swing Grid Listener</h1><p>See and hear how swing shifts offbeat eighth notes within an otherwise steady grid.</p></div>
+    <a href="https://github.com/netcodermike/swing-grid-listener">Project source ↗</a>
+  </div>
+  <div class="workspace">
+    <section class="panel stage" aria-label="Project workspace">
+      <canvas width="760" height="368" aria-label="Straight and swung two-bar timing comparison"></canvas>
+      <p id="reading" role="status"></p>
+    </section>
+    <section class="panel controls" aria-label="Controls">
+      <form id="settings"><label for="tempo">Tempo (BPM)<output id="tempo-value" for="tempo"></output><input id="tempo" type="range" min="45" max="180" step="1" value="100"></label><label for="swing">First eighth share (%)<output id="swing-value" for="swing"></output><input id="swing" type="range" min="50" max="75" step="1" value="62"></label><button id="listen" type="button">Play swung and straight</button><p>Hear two bars with swing, followed by two bars with straight eighths at the same tempo.</p></form>
+    </section>
+  </div>
+</main>
+</body>
+</html>
