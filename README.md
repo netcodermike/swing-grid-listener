@@ -14,6 +14,8 @@ Run the following command in this repository and open [localhost:8000](http://lo
 
 The beat starts stay fixed. The second eighth moves later as its predecessor gains time. Playback synthesizes clicks with the Web Audio API after pressing the button.
 
+Choose straight eighths, swung eighths, or both in the same order as the plot. Each selected version plays two bars.
+
 ## Verify
 
 Run the following command with Node.js 22 or newer.
